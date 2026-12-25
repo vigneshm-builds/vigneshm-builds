@@ -194,7 +194,6 @@ class VigneshM:
 ## 📬 Contact
 
 - 📧 **Email:** [vignesh2310827@ssn.edu.in](mailto:vignesh2310827@ssn.edu.in)
-- 📞 **Phone:** +91 94872 60914
 - 💻 **GitHub:** [github.com/Vignesh150606](https://github.com/Vignesh150606)
 - 🔗 **LinkedIn:** [linkedin.com/in/vignesh-m-51a064306](https://linkedin.com/in/vignesh-m-51a064306)
 - 🧩 **LeetCode:** [LeetCode Profile](https://leetcode.com)
